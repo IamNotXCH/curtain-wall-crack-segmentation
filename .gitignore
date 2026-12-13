@@ -1,0 +1,19 @@
+# Model weights and local training outputs
+weights/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+/runs/
+
+# Python and operating-system files
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+desktop.ini
+
+# Local datasets and sample bundle
+/cracksegmentation/
+/cracksegmentation.zip
